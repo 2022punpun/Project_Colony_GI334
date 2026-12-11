@@ -56,6 +56,11 @@ MonoBehaviour:
   townIcon: {fileID: 0}
   towns: []
   units: []
+  isTropicalNatives: 0
+  money: 1000
+  leaderSprite: {fileID: 0}
+  metByPlayer: 0
+  atPeaceWithPlayer: 1
 --- !u!1 &4294236361207472739
 GameObject:
   m_ObjectHideFlags: 0

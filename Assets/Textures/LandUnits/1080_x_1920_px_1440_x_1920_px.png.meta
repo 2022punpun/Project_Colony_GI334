@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 5bd265eb9a75ce94f92be318f64bf966
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2000593962394538135
+    second: 1080_x_1920_px_1440_x_1920_px_0
+  - first:
+      213: 861326781061759534
+    second: 1080_x_1920_px_1440_x_1920_px_1
+  - first:
+      213: 6966684097312038231
+    second: 1080_x_1920_px_1440_x_1920_px_2
+  - first:
+      213: -1336683401798289046
+    second: 1080_x_1920_px_1440_x_1920_px_3
+  - first:
+      213: -81558835002227470
+    second: 1080_x_1920_px_1440_x_1920_px_4
+  - first:
+      213: 8948193655162781458
+    second: 1080_x_1920_px_1440_x_1920_px_5
+  - first:
+      213: -1973513404874854819
+    second: 1080_x_1920_px_1440_x_1920_px_6
+  - first:
+      213: -7347688268912830266
+    second: 1080_x_1920_px_1440_x_1920_px_7
+  - first:
+      213: 2147004329312489788
+    second: 1080_x_1920_px_1440_x_1920_px_8
+  - first:
+      213: -8752411012836982518
+    second: 1080_x_1920_px_1440_x_1920_px_9
+  - first:
+      213: -1659531540769190341
+    second: 1080_x_1920_px_1440_x_1920_px_10
+  - first:
+      213: 1357314159492833387
+    second: 1080_x_1920_px_1440_x_1920_px_11
+  - first:
+      213: -5015334039396677752
+    second: 1080_x_1920_px_1440_x_1920_px_12
+  - first:
+      213: 2471723718045301080
+    second: 1080_x_1920_px_1440_x_1920_px_13
+  - first:
+      213: 3329585992350037736
+    second: 1080_x_1920_px_1440_x_1920_px_14
+  - first:
+      213: 1687090304845833497
+    second: 1080_x_1920_px_1440_x_1920_px_15
+  - first:
+      213: 3389117220617809662
+    second: 1080_x_1920_px_1440_x_1920_px_16
+  - first:
+      213: -1415591875766470833
+    second: 1080_x_1920_px_1440_x_1920_px_17
+  - first:
+      213: -5599403279919978171
+    second: 1080_x_1920_px_1440_x_1920_px_18
+  - first:
+      213: -1411434968096978831
+    second: 1080_x_1920_px_1440_x_1920_px_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 784, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Free Colonist
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1351
+        width: 171
+        height: 347
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7905154fb9983cb10800000000000000
+      internalID: 2000593962394538135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldier
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1350
+        width: 228
+        height: 351
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2287b4d42c04fb00800000000000000
+      internalID: 861326781061759534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hardy Pioneers
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1349
+        width: 198
+        height: 350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d95a28642aea060800000000000000
+      internalID: 6966684097312038231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plain Indians
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1346
+        width: 188
+        height: 351
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69f6a23785237de0800000000000000
+      internalID: -1336683401798289046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tropical Indians
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 1344
+        width: 181
+        height: 371
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4c563fbae3edef0800000000000000
+      internalID: -81558835002227470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scouts
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 995
+        width: 259
+        height: 351
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fb16548be5e2c70800000000000000
+      internalID: 8948193655162781458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farmer
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 998
+        width: 229
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e66fea30cac94e0800000000000000
+      internalID: -1973513404874854819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fur Trapper
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 649
+        width: 220
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8552bf274c70a90800000000000000
+      internalID: -7347688268912830266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fisherman
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 998
+        width: 199
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3195ebef01bbcd10800000000000000
+      internalID: 2147004329312489788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumberjack
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 997
+        width: 217
+        height: 350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0182ab5e80398680800000000000000
+      internalID: -8752411012836982518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carpenter
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 998
+        width: 212
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e45e23bd828f8e0800000000000000
+      internalID: -1659531540769190341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ore Miner
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 651
+        width: 207
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60ad25690626d210800000000000000
+      internalID: 1357314159492833387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackSmith
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 653
+        width: 224
+        height: 337
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88706d77344f56ab0800000000000000
+      internalID: -5015334039396677752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fur Trader
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 653
+        width: 217
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8597ff430a35d4220800000000000000
+      internalID: 2471723718045301080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cotton Planter
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 643
+        width: 195
+        height: 350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6f323b1d0153e20800000000000000
+      internalID: 3329585992350037736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cotton Weaver
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 320
+        width: 229
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915675491bfb96710800000000000000
+      internalID: 1687090304845833497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Missionary
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 296
+        width: 168
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe6515e720980f20800000000000000
+      internalID: 3389117220617809662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Statesman
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 292
+        width: 172
+        height: 359
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47b20a60beca5ce0800000000000000
+      internalID: -1415591875766470833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gunsmith
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 294
+        width: 262
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5496632426cea42b0800000000000000
+      internalID: -5599403279919978171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Criminal
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 294
+        width: 154
+        height: 347
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178c307ef53996ce0800000000000000
+      internalID: -1411434968096978831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlackSmith: -5015334039396677752
+      Carpenter: -1659531540769190341
+      Cotton Planter: 3329585992350037736
+      Cotton Weaver: 1687090304845833497
+      Criminal: -1411434968096978831
+      Farmer: -1973513404874854819
+      Fisherman: 2147004329312489788
+      Free Colonist: 2000593962394538135
+      Fur Trader: 2471723718045301080
+      Fur Trapper: -7347688268912830266
+      Gunsmith: -5599403279919978171
+      Hardy Pioneers: 6966684097312038231
+      Lumberjack: -8752411012836982518
+      Missionary: 3389117220617809662
+      Ore Miner: 1357314159492833387
+      Plain Indians: -1336683401798289046
+      Scouts: 8948193655162781458
+      Soldier: 861326781061759534
+      Statesman: -1415591875766470833
+      Tropical Indians: -81558835002227470
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
