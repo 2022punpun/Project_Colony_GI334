@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 3c972faf02ac47d4a814d4ab4a51eb3e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8801303711501435047
+    second: hex (1)_0
+  - first:
+      213: 939834865271413672
+    second: hex (1)_1
+  - first:
+      213: 2650435138951322920
+    second: hex (1)_2
+  - first:
+      213: -3494584387135771719
+    second: hex (1)_3
+  - first:
+      213: -6003159973839384918
+    second: hex (1)_4
+  - first:
+      213: -2365005144492161954
+    second: hex (1)_5
+  - first:
+      213: 1445860116984208522
+    second: hex (1)_6
+  - first:
+      213: -6333474504347067274
+    second: hex (1)_7
+  - first:
+      213: -3833964820279743551
+    second: hex (1)_8
+  - first:
+      213: 5974253037840421285
+    second: hex (1)_9
+  - first:
+      213: 6797962215994268721
+    second: hex (1)_10
+  - first:
+      213: -5852709476501431507
+    second: hex (1)_11
+  - first:
+      213: 8681998228572897909
+    second: hex (1)_12
+  - first:
+      213: -7288425934869205078
+    second: hex (1)_13
+  - first:
+      213: -6749352568419096747
+    second: hex (1)_14
+  - first:
+      213: 1869563427497335333
+    second: hex (1)_15
+  - first:
+      213: -6115266312364708577
+    second: hex (1)_16
+  - first:
+      213: 5210139786978450931
+    second: hex (1)_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ocean
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 720
+        width: 228
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0ce542813842a70800000000000000
+      internalID: 8801303711501435047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grassland
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 719
+        width: 226
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab970c94d6fa0d00800000000000000
+      internalID: 939834865271413672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prairie
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 719
+        width: 224
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d186d57bc38c420800000000000000
+      internalID: 2650435138951322920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Savannah
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 719
+        width: 225
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb6527d30eb08fc0800000000000000
+      internalID: -3494584387135771719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plain
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 719
+        width: 225
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaec5755fcd70bca0800000000000000
+      internalID: -6003159973839384918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tundra
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 721
+        width: 225
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54c296f950dd2fd0800000000000000
+      internalID: -2365005144492161954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conifer Forest
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 416
+        width: 228
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c9fbbad1ab01410800000000000000
+      internalID: 1445860116984208522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Broadleaf Forest
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 416
+        width: 227
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c56669e7afa18a0800000000000000
+      internalID: -6333474504347067274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Savanna Woodland
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 416
+        width: 225
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cba1e52f450bcac0800000000000000
+      internalID: -3833964820279743551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mixed Forest
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 416
+        width: 226
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1d6c62c7fc8e250800000000000000
+      internalID: 5974253037840421285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boreal Forest
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 416
+        width: 224
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c9dd84e96375e50800000000000000
+      internalID: 6797962215994268721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scrub Forest
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 416
+        width: 226
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2bd1977dbff6cea0800000000000000
+      internalID: -5852709476501431507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tropical Rainforest
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 114
+        width: 228
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57288a2c367ac7870800000000000000
+      internalID: 8681998228572897909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 113
+        width: 227
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf606c5a3f4ada90800000000000000
+      internalID: -7288425934869205078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swamp
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 113
+        width: 225
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557628f399b7552a0800000000000000
+      internalID: -6749352568419096747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arctic
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 113
+        width: 224
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a5a0d280602f910800000000000000
+      internalID: 1869563427497335333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hills
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 113
+        width: 225
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1da69060b5322ba0800000000000000
+      internalID: -6115266312364708577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mountains
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 113
+        width: 225
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fddaf028822e4840800000000000000
+      internalID: 5210139786978450931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8b7f9fa7559073344b3271c09afc2287
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arctic: 1869563427497335333
+      Boreal Forest: 6797962215994268721
+      Broadleaf Forest: -6333474504347067274
+      Conifer Forest: 1445860116984208522
+      Desert: -7288425934869205078
+      Grassland: 939834865271413672
+      Hills: -6115266312364708577
+      Mixed Forest: 5974253037840421285
+      Mountains: 5210139786978450931
+      Ocean: 8801303711501435047
+      Plain: -6003159973839384918
+      Prairie: 2650435138951322920
+      Savanna Woodland: -3833964820279743551
+      Savannah: -3494584387135771719
+      Scrub Forest: -5852709476501431507
+      Swamp: -6749352568419096747
+      Tropical Rainforest: 8681998228572897909
+      Tundra: -2365005144492161954
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

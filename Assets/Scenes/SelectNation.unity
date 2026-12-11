@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 774201d140237a34e863d60a59960e46, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c3a40757cd1fe6643857514363f868f5, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1057,11 +1057,11 @@ PrefabInstance:
     - target: {fileID: 2742471698564095091, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 8225b673658d1b141804be64137f3e22, type: 3}
+      objectReference: {fileID: -1761611153, guid: 57d356704ce6dec4e84d28b637a0d676, type: 3}
     - target: {fileID: 5200705544059637831, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 5fdd9b40a1e76ce4fb72bc44a68ec27c, type: 3}
+      objectReference: {fileID: -1252423038676735824, guid: 150edb5dbd09e3141a96a4518f5fbb32, type: 3}
     - target: {fileID: 5561802213167238023, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Name
       value: NationCard (2)
@@ -1211,14 +1211,30 @@ PrefabInstance:
     - target: {fileID: 2742471698564095091, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 797293bc2aecdb74cba3f5ff987c851b, type: 3}
+      objectReference: {fileID: 1320547444, guid: 57d356704ce6dec4e84d28b637a0d676, type: 3}
     - target: {fileID: 5200705544059637831, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 9c629630db6e690469b5a1c511d7bd1d, type: 3}
+      objectReference: {fileID: 1112701941274300836, guid: 150edb5dbd09e3141a96a4518f5fbb32, type: 3}
     - target: {fileID: 5561802213167238023, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Name
       value: NationCard (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6420516126001162241, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.2704966
+      objectReference: {fileID: 0}
+    - target: {fileID: 6420516126001162241, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.769921
+      objectReference: {fileID: 0}
+    - target: {fileID: 6420516126001162241, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.6352483
+      objectReference: {fileID: 0}
+    - target: {fileID: 6420516126001162241, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -3.9
       objectReference: {fileID: 0}
     - target: {fileID: 7338730109153838068, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_text
@@ -1261,14 +1277,14 @@ RectTransform:
   m_GameObject: {fileID: 593175734}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.567748, y: 0.8602504, z: 0.91516}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1598312262}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 52}
+  m_AnchoredPosition: {x: 18, y: -27}
   m_SizeDelta: {x: 768, y: 1024}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &593175736
@@ -1291,7 +1307,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: a2adac983c413c04c8ba7fd7695937d0, type: 3}
+  m_Sprite: {fileID: 686489422, guid: 9633524a4ce1d7c42aa55ef0f262d329, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2100,7 +2116,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 6fb405466e6fd9f4a91c13dcf0e4c4bc, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ac40f30e57137ff4d9ddc5ea46266d35, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2249,11 +2265,11 @@ PrefabInstance:
     - target: {fileID: 2742471698564095091, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 0fb095a3b955c614287ba3ff356d83ae, type: 3}
+      objectReference: {fileID: 1676321163, guid: 57d356704ce6dec4e84d28b637a0d676, type: 3}
     - target: {fileID: 5200705544059637831, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: b8f79c2d55171fd4d9a118c48719c85f, type: 3}
+      objectReference: {fileID: -643588312621719292, guid: 150edb5dbd09e3141a96a4518f5fbb32, type: 3}
     - target: {fileID: 5561802213167238023, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Name
       value: NationCard (3)
@@ -2543,7 +2559,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 8c8f269b3c643164eb79e43313767fb2, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 2fe508afd2cfac845a6cba92f090d197, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2807,8 +2823,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 830, y: -142.8}
-  m_SizeDelta: {x: 400, y: 800}
+  m_AnchoredPosition: {x: 831.3655, y: -142.8}
+  m_SizeDelta: {x: 397.269, y: 800}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1121409994
 MonoBehaviour:
@@ -2931,7 +2947,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 1098245280}
   m_Direction: 2
   m_Value: 0
-  m_Size: 0.9999959
+  m_Size: 0.99995697
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -3287,7 +3303,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0.00007252315}
+  m_AnchoredPosition: {x: 0, y: 0.0066947625}
   m_SizeDelta: {x: 0, y: 715}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1344004149
@@ -3781,11 +3797,11 @@ PrefabInstance:
     - target: {fileID: 2742471698564095091, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: b7c14a9bad551354686f62d5a98ba9ff, type: 3}
+      objectReference: {fileID: -661268239, guid: 57d356704ce6dec4e84d28b637a0d676, type: 3}
     - target: {fileID: 5200705544059637831, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: ca50055e0f42e724c850b57b40341526, type: 3}
+      objectReference: {fileID: 3011191122049525012, guid: 150edb5dbd09e3141a96a4518f5fbb32, type: 3}
     - target: {fileID: 5561802213167238023, guid: 16992e665a5e9634d94a9a34fcab4b10, type: 3}
       propertyPath: m_Name
       value: NationCard (1)

@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: d0ad4ce49aef6914481f3b5355ae1093
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2384460615685537402
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_0
+  - first:
+      213: -8302990550234658382
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_1
+  - first:
+      213: -2465223289880482861
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_2
+  - first:
+      213: -4976071412243467270
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_3
+  - first:
+      213: -4706360529048169243
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_4
+  - first:
+      213: -500957010609147071
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_5
+  - first:
+      213: -7760472896876963460
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_6
+  - first:
+      213: 2243560322434643685
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_7
+  - first:
+      213: 2988127911665656593
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_8
+  - first:
+      213: -1754127558497657176
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_9
+  - first:
+      213: -8047623028382634852
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_10
+  - first:
+      213: 17085272701626646
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_11
+  - first:
+      213: -6862052593107292733
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_12
+  - first:
+      213: 7923455198163059
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_13
+  - first:
+      213: -7712953466897203856
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_14
+  - first:
+      213: -6333612601838286138
+    second: dd72a2d7-61aa-4ddf-b6e2-d60cdc549cff (1)_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Armory
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 805
+        width: 267
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e78daeb4e471120800000000000000
+      internalID: 2384460615685537402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith's
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 802
+        width: 247
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b986dfe51ad5cc80800000000000000
+      internalID: -8302990550234658382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carpenter's
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 808
+        width: 280
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db67aaaa74c9cdd0800000000000000
+      internalID: -2465223289880482861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Church
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 796
+        width: 232
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af370483a6171fab0800000000000000
+      internalID: -4976071412243467270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dock
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 577
+        width: 323
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e41a21c806afaeb0800000000000000
+      internalID: -4706360529048169243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fur Trader's
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 582
+        width: 249
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14376e6c04e3c09f0800000000000000
+      internalID: -500957010609147071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Printing
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 581
+        width: 256
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c791a9c54034d4490800000000000000
+      internalID: -7760472896876963460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum Distiller's
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 583
+        width: 281
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6b0e2f93ab22f10800000000000000
+      internalID: 2243560322434643685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Schoolhouse
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 347
+        width: 280
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113e24ef086f77920800000000000000
+      internalID: 2988127911665656593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stable
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 345
+        width: 302
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae1601874618a7e0800000000000000
+      internalID: -1754127558497657176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tobacconist's House
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 342
+        width: 268
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ceffa6e79115090800000000000000
+      internalID: -8047623028382634852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Townhal
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 333
+        width: 292
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619654a07f2bc3000800000000000000
+      internalID: 17085272701626646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warehouse
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 91
+        width: 316
+        height: 219
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdaac5f58715c0a0800000000000000
+      internalID: -6862052593107292733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Weaver's
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 87
+        width: 307
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370fa7c27562c1000800000000000000
+      internalID: 7923455198163059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stockade
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 85
+        width: 337
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d7974dfa516f490800000000000000
+      internalID: -7712953466897203856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom House
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 81
+        width: 288
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cacd7245ec7a18a0800000000000000
+      internalID: -6333612601838286138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0e0359bc33b68464eb5023a113cda62b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Armory: 2384460615685537402
+      Blacksmith's: -8302990550234658382
+      Carpenter's: -2465223289880482861
+      Church: -4976071412243467270
+      Custom House: -6333612601838286138
+      Dock: -4706360529048169243
+      Fur Trader's: -500957010609147071
+      Printing: -7760472896876963460
+      Rum Distiller's: 2243560322434643685
+      Schoolhouse: 2988127911665656593
+      Stable: -1754127558497657176
+      Stockade: -7712953466897203856
+      Tobacconist's House: -8047623028382634852
+      Townhal: 17085272701626646
+      Warehouse: -6862052593107292733
+      Weaver's: 7923455198163059
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 336ce6c4f9f3ca341838f37e5cfaf6a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6607373876875945443
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_0"
+  - first:
+      213: -1381590372585967340
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_1"
+  - first:
+      213: -6950976951754295379
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_2"
+  - first:
+      213: -782116651136344798
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_3"
+  - first:
+      213: -2426845728604528798
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_4"
+  - first:
+      213: 2727341467354905040
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_5"
+  - first:
+      213: -8590440044644577862
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_6"
+  - first:
+      213: -3272334598192478359
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_7"
+  - first:
+      213: 6995315799389090929
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_8"
+  - first:
+      213: 8272081690447959421
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_9"
+  - first:
+      213: -1557553214947700729
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_10"
+  - first:
+      213: -6530562476987441832
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_11"
+  - first:
+      213: 7454426104514964729
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_12"
+  - first:
+      213: -8261156230478042346
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_13"
+  - first:
+      213: -5268908440036407614
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_14"
+  - first:
+      213: -8753816611253687563
+    second: "ChatGPT Image 12 \u0E18.\u0E04. 2569 02_52_46 (1)_15"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corn
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 716
+        width: 252
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5e26d988b12bb50800000000000000
+      internalID: 6607373876875945443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sugar
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 711
+        width: 304
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411f9e840ea93dce0800000000000000
+      internalID: -1381590372585967340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tobacco
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 718
+        width: 282
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7f1cc4a4b298f90800000000000000
+      internalID: -6950976951754295379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cotton
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 709
+        width: 257
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d9914bc0d5525f0800000000000000
+      internalID: -782116651136344798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furs
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 491
+        width: 301
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f5ad5faac125ed0800000000000000
+      internalID: -2426845728604528798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lumber
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 487
+        width: 294
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9b1ee4d9679d520800000000000000
+      internalID: 2727341467354905040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Ore
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 491
+        width: 253
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd4ba22b40a8c880800000000000000
+      internalID: -8590440044644577862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silver
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 489
+        width: 264
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967448045055692d0800000000000000
+      internalID: -3272334598192478359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 259
+        width: 219
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174b34228aa541160800000000000000
+      internalID: 6995315799389090929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rum
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 264
+        width: 237
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75d92858765cc270800000000000000
+      internalID: 8272081690447959421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cigar
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 254
+        width: 235
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70056407a95726ae0800000000000000
+      internalID: -1557553214947700729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloth
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 265
+        width: 310
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d1baf0708ce55a0800000000000000
+      internalID: -6530562476987441832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coat
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 29
+        width: 254
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc630cfb01737760800000000000000
+      internalID: 7454426104514964729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trade Goods
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 16
+        width: 276
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61be9588d2a7a5d80800000000000000
+      internalID: -8261156230478042346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tools
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 22
+        width: 272
+        height: 211
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6829d80b311e6b0800000000000000
+      internalID: -5268908440036407614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Musket
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 45
+        width: 356
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa6f49fb22348680800000000000000
+      internalID: -8753816611253687563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4f8c0a2e83121234280b6ebaa18e3f10
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cigar: -1557553214947700729
+      Cloth: -6530562476987441832
+      Coat: 7454426104514964729
+      Corn: 6607373876875945443
+      Cotton: -782116651136344798
+      Furs: -2426845728604528798
+      Horse: 6995315799389090929
+      Iron Ore: -8590440044644577862
+      Lumber: 2727341467354905040
+      Musket: -8753816611253687563
+      Rum: 8272081690447959421
+      Silver: -3272334598192478359
+      Sugar: -1381590372585967340
+      Tobacco: -6950976951754295379
+      Tools: -5268908440036407614
+      Trade Goods: -8261156230478042346
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
